@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serena Hotel | Luxury Hospitality</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏨</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <i class="fas fa-hotel"></i>
+                    <span>Serena Hotel</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#rooms" class="nav-link">Rooms & Suites</a></li>
+                    <li><a href="#dining" class="nav-link">Dining</a></li>
+                    <li><a href="#amenities" class="nav-link">Amenities</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                
+                <button class="btn-book" id="bookNowBtn">Book Now</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1 class="hero-title">Experience Luxury at Serena Hotel</h1>
+                <p class="hero-subtitle">Where elegance meets comfort in the heart of the city</p>
+                <div class="hero-buttons">
+                    <a href="#rooms" class="btn-primary">View Rooms</a>
+                    <a href="#contact" class="btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Welcome to Serena Hotel</h2>
+                <p>An oasis of luxury and tranquility since 1970</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Serena Hotel offers an unparalleled experience in luxury hospitality. Located in the most prestigious district of the city, we provide world-class service, exquisite dining, and exceptional comfort for both business and leisure travelers.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-concierge-bell"></i>
+                            <h4>24/7 Concierge</h4>
+                            <p>Personalized service available round the clock</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-wifi"></i>
+                            <h4>High-Speed WiFi</h4>
+                            <p>Complimentary high-speed internet throughout</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-swimming-pool"></i>
+                            <h4>Infinity Pool</h4>
+                            <p>Stunning rooftop pool with panoramic views</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-spa"></i>
+                            <h4>Luxury Spa</h4>
+                            <p>Rejuvenating treatments for mind and body</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Serena Hotel Lobby">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="rooms-section" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2>Rooms & Suites</h2>
+                <p>Designed for comfort, equipped for luxury</p>
+            </div>
+            
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Deluxe Room">
+                        <span class="room-price">$299/night</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Room</h3>
+                        <p>Spacious room with king bed, city views, and luxury amenities.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user-friends"></i> 2 Guests</span>
+                            <span><i class="fas fa-ruler-combined"></i> 450 sq.ft.</span>
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                        </div>
+                        <button class="btn-book-room" data-room="Deluxe Room">Book Now</button>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Executive Suite">
+                        <span class="room-price">$499/night</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Executive Suite</h3>
+                        <p>Separate living area, premium amenities, and panoramic city views.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user-friends"></i> 4 Guests</span>
+                            <span><i class="fas fa-ruler-combined"></i> 750 sq.ft.</span>
+                            <span><i class="fas fa-bed"></i> 2 King Beds</span>
+                        </div>
+                        <button class="btn-book-room" data-room="Executive Suite">Book Now</button>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Presidential Suite">
+                        <span class="room-price">$899/night</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Presidential Suite</h3>
+                        <p>Ultimate luxury with private dining, butler service, and jacuzzi.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-user-friends"></i> 6 Guests</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1500 sq.ft.</span>
+                            <span><i class="fas fa-bed"></i> 3 King Beds</span>
+                        </div>
+                        <button class="btn-book-room" data-room="Presidential Suite">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Section -->
+    <section class="dining-section" id="dining">
+        <div class="container">
+            <div class="section-header">
+                <h2>Dining Experiences</h2>
+                <p>Culinary excellence in every bite</p>
+            </div>
+            
+            <div class="dining-content">
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="La Serena Restaurant">
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>La Serena Restaurant</h3>
+                        <p class="restaurant-cuisine">International Cuisine • Fine Dining</p>
+                        <p>Experience world-class gourmet dining with our award-winning chefs creating culinary masterpieces from locally sourced ingredients.</p>
+                        <div class="restaurant-hours">
+                            <h4>Hours:</h4>
+                            <p>Breakfast: 7:00 AM - 11:00 AM</p>
+                            <p>Lunch: 12:00 PM - 3:00 PM</p>
+                            <p>Dinner: 6:00 PM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="restaurant-card reverse">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sky Lounge">
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Sky Lounge</h3>
+                        <p class="restaurant-cuisine">Cocktails • Light Bites • Rooftop Views</p>
+                        <p>Unwind with signature cocktails and panoramic city views at our stylish rooftop lounge, featuring live music on weekends.</p>
+                        <div class="restaurant-hours">
+                            <h4>Hours:</h4>
+                            <p>Monday - Thursday: 4:00 PM - 1:00 AM</p>
+                            <p>Friday - Sunday: 2:00 PM - 2:00 AM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities-section" id="amenities">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hotel Amenities</h2>
+                <p>Everything you need for a perfect stay</p>
+            </div>
+            
+            <div class="amenities-grid">
+                <div class="amenity">
+                    <div class="amenity-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Fitness Center</h3>
+                    <p>State-of-the-art equipment with personal training available</p>
+                </div>
+                
+                <div class="amenity">
+                    <div class="amenity-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Serena Spa</h3>
+                    <p>Relax with our range of therapeutic treatments and massages</p>
+                </div>
+                
+                <div class="amenity">
+                    <div class="amenity-icon">
+                        <i class="fas fa-swimmer"></i>
+                    </div>
+                    <h3>Infinity Pool</h3>
+                    <p>Year-round heated pool with stunning city skyline views</p>
+                </div>
+                
+                <div class="amenity">
+                    <div class="amenity-icon">
+                        <i class="fas fa-business-time"></i>
+                    </div>
+                    <h3>Business Center</h3>
+                    <p>Fully equipped meeting rooms and conference facilities</p>
+                </div>
+                
+                <div class="amenity">
+                    <div class="amenity-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Valet Parking</h3>
+                    <p>Complimentary valet service for all hotel guests</p>
+                </div>
+                
+                <div class="amenity">
+                    <div class="amenity-icon">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <h3>Beach Access</h3>
+                    <p>Private beach access with loungers and towel service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Book Your Stay</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="roomType">Room Type</label>
+                    <select id="roomType" required>
+                        <option value="">Select Room Type</option>
+                        <option value="Deluxe Room">Deluxe Room - $299/night</option>
+                        <option value="Executive Suite">Executive Suite - $499/night</option>
+                        <option value="Presidential Suite">Presidential Suite - $899/night</option>
+                    </select>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="checkIn">Check-in Date</label>
+                        <input type="date" id="checkIn" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkOut">Check-out Date</label>
+                        <input type="date" id="checkOut" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guests">Guests</label>
+                        <select id="guests" required>
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5+">5+ Guests</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="nights">Number of Nights</label>
+                        <input type="number" id="nights" min="1" value="1" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="totalCost">Estimated Total</label>
+                    <div class="total-cost" id="totalCost">$0.00</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="guestName">Full Name</label>
+                    <input type="text" id="guestName" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="guestEmail">Email Address</label>
+                    <input type="email" id="guestEmail" placeholder="Enter your email" required>
+                </div>
+                
+                <button type="submit" class="btn-primary">Complete Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>We're here to help with your stay</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>123 Luxury Avenue, Prestige District</p>
+                            <p>Cityville, CV 10001</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>Reservations: (555) 123-4567</p>
+                            <p>Main Desk: (555) 123-4568</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>reservations@serenahotel.com</p>
+                            <p>info@serenahotel.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Front Desk Hours</h3>
+                            <p>24 hours a day, 7 days a week</p>
+                            <p>Check-in: 3:00 PM | Check-out: 12:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-hotel"></i>
+                <span>Serena Hotel</span>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#rooms">Rooms</a>
+                <a href="#dining">Dining</a>
+                <a href="#amenities">Amenities</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tripadvisor"></i></a>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4>Stay Updated</h4>
+                <p>Subscribe to our newsletter for special offers</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Your email address">
+                    <button type="submit">Subscribe</button>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Serena Hotel. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for luxury travelers worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
